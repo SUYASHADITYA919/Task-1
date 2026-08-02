@@ -1,4 +1,4 @@
-# Task-1
+# My Quizzo 🧠
 Deployed LINK- https://suyashaditya919.github.io/Task-1/
 
 My Quizzo 🧠
